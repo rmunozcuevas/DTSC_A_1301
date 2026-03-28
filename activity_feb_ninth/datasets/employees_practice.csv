@@ -1,0 +1,11 @@
+employee_id,role,team,years_exp,annual_salary_k
+E001,Quant,Alpha,2,95
+E002,Data Scientist,Beta,4,120
+E003,Analyst,Alpha,1,72
+E004,ML Engineer,Gamma,6,155
+E005,Data Scientist,Alpha,3,110
+E006,Quant,Beta,5,140
+E007,Analyst,Gamma,2,80
+E008,ML Engineer,Beta,7,165
+E009,Data Scientist,Gamma,5,130
+E010,Quant,Alpha,8,180

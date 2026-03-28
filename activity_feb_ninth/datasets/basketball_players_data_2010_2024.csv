@@ -1,0 +1,89 @@
+year,player,team,games_played,points_per_game,rebounds_per_game,assists_per_game,field_goal_pct,three_point_pct,mvp_ranking,mvp_shares,position,annual_salary_millions,team_won_championship
+2010,LeBron James,Cleveland Cavaliers,76,29.7,7.3,8.6,0.503,0.333,3,0.259,SF,15.8,FALSE
+2011,LeBron James,Miami Heat,79,26.7,7.5,7,0.51,0.33,3,0.114,SF,16.6,FALSE
+2012,LeBron James,Miami Heat,62,27.1,7.9,6.2,0.531,0.362,1,0.853,SF,17.5,TRUE
+2013,LeBron James,Miami Heat,76,26.8,8,7.3,0.565,0.406,1,0.959,SF,19.1,TRUE
+2014,LeBron James,Miami Heat,77,27.1,6.9,6.3,0.567,0.379,2,0.287,SF,20.6,FALSE
+2015,LeBron James,Cleveland Cavaliers,69,25.3,6,7.4,0.488,0.354,3,0.169,SF,22.9,FALSE
+2016,LeBron James,Cleveland Cavaliers,76,25.3,7.4,6.8,0.52,0.309,3,0.186,SF,23.5,TRUE
+2017,LeBron James,Cleveland Cavaliers,74,26.4,8.6,8.7,0.548,0.363,4,0.096,SF,31,FALSE
+2018,LeBron James,Cleveland Cavaliers,82,27.5,8.6,9.1,0.542,0.367,2,0.288,SF,33.3,FALSE
+2019,LeBron James,Los Angeles Lakers,55,27.4,8.5,8.3,0.51,0.339,17,0.003,SF,35.7,FALSE
+2020,LeBron James,Los Angeles Lakers,67,25.3,7.8,10.2,0.493,0.348,2,0.259,SF,37.4,TRUE
+2021,LeBron James,Los Angeles Lakers,45,25,7.7,7.8,0.513,0.365,5,0.061,SF,39.2,FALSE
+2022,LeBron James,Los Angeles Lakers,56,30.3,8.2,6.2,0.524,0.355,6,0.022,SF,41.2,FALSE
+2023,LeBron James,Los Angeles Lakers,55,28.9,8.3,6.8,0.5,0.323,9,0.016,SF,44.5,FALSE
+2024,LeBron James,Los Angeles Lakers,71,25.7,7.3,8.3,0.54,0.41,11,0.008,SF,47.6,FALSE
+2010,Kevin Durant,Oklahoma City Thunder,82,30.1,7.6,2.8,0.476,0.365,2,0.415,SF,5.6,FALSE
+2011,Kevin Durant,Oklahoma City Thunder,78,27.7,6.8,2.7,0.462,0.387,6,0.038,SF,6.1,FALSE
+2012,Kevin Durant,Oklahoma City Thunder,66,28,8,3.5,0.496,0.387,2,0.133,SF,16.7,FALSE
+2013,Kevin Durant,Oklahoma City Thunder,81,28.1,7.9,4.6,0.51,0.416,2,0.037,SF,17.8,FALSE
+2014,Kevin Durant,Oklahoma City Thunder,81,32,7.4,5.5,0.503,0.391,1,0.713,SF,19,FALSE
+2015,Kevin Durant,Oklahoma City Thunder,27,25.4,6.6,4.1,0.51,0.403,25,0,SF,20.2,FALSE
+2016,Kevin Durant,Oklahoma City Thunder,72,28.2,8.2,5,0.505,0.387,2,0.302,SF,26.5,FALSE
+2017,Kevin Durant,Golden State Warriors,62,25.1,8.3,4.8,0.537,0.375,7,0.048,SF,25,TRUE
+2018,Kevin Durant,Golden State Warriors,68,26.4,6.8,5.4,0.516,0.419,7,0.04,SF,25,TRUE
+2019,Kevin Durant,Golden State Warriors,78,26,6.4,5.9,0.521,0.353,5,0.073,SF,30,FALSE
+2020,Kevin Durant,Brooklyn Nets,35,26.9,7.1,5.6,0.537,0.389,15,0.005,SF,31.5,FALSE
+2021,Kevin Durant,Brooklyn Nets,55,29.9,7.4,6.4,0.518,0.45,3,0.13,SF,40.9,FALSE
+2022,Kevin Durant,Brooklyn Nets,55,29.9,7.4,6.4,0.518,0.383,7,0.02,SF,42,FALSE
+2023,Kevin Durant,Phoenix Suns,47,29.1,6.7,5,0.566,0.423,8,0.019,SF,44.1,FALSE
+2024,Kevin Durant,Phoenix Suns,75,27.1,6.6,5,0.523,0.413,12,0.007,SF,47,FALSE
+2010,James Harden,Oklahoma City Thunder,82,9.9,3.2,1.8,0.4,0.375,50,0,SG,1.8,FALSE
+2011,James Harden,Oklahoma City Thunder,82,12.2,4.1,2.1,0.493,0.39,45,0,SG,1.9,FALSE
+2012,James Harden,Oklahoma City Thunder,62,16.8,4.1,3.7,0.49,0.39,30,0,SG,2,FALSE
+2013,James Harden,Houston Rockets,78,25.9,4.9,5.8,0.438,0.368,5,0.023,SG,13.7,FALSE
+2014,James Harden,Houston Rockets,73,22,4.7,6.1,0.456,0.366,12,0.002,SG,14.7,FALSE
+2015,James Harden,Houston Rockets,81,27.4,5.7,7,0.44,0.375,2,0.345,SG,15.8,FALSE
+2016,James Harden,Houston Rockets,82,29,6.1,7.5,0.44,0.347,6,0.039,SG,26.5,FALSE
+2017,James Harden,Houston Rockets,81,29.1,8.1,11.2,0.44,0.347,2,0.353,PG,26.5,FALSE
+2018,James Harden,Houston Rockets,72,30.4,5.4,8.8,0.449,0.367,1,0.965,PG,28.3,FALSE
+2019,James Harden,Houston Rockets,78,36.1,6.6,7.5,0.442,0.368,2,0.776,PG,30.4,FALSE
+2020,James Harden,Houston Rockets,68,34.3,6.6,7.5,0.444,0.355,4,0.098,PG,38.2,FALSE
+2021,James Harden,Brooklyn Nets,44,24.6,7.9,10.9,0.466,0.362,7,0.044,PG,41.3,FALSE
+2022,James Harden,Philadelphia 76ers,65,22,7.7,10.3,0.44,0.33,15,0.002,PG,44.3,FALSE
+2023,James Harden,Philadelphia 76ers,58,21,6.1,10.7,0.441,0.388,20,0.001,PG,33,FALSE
+2024,James Harden,Los Angeles Clippers,72,16.6,5.1,8.5,0.426,0.385,35,0,PG,35.6,FALSE
+2017,Joel Embiid,Philadelphia 76ers,31,20.2,7.8,2.1,0.466,0.367,25,0,C,4.8,FALSE
+2018,Joel Embiid,Philadelphia 76ers,63,22.9,11,3.2,0.484,0.308,6,0.053,C,6.1,FALSE
+2019,Joel Embiid,Philadelphia 76ers,64,27.5,13.6,3.7,0.484,0.301,4,0.093,C,25.5,FALSE
+2020,Joel Embiid,Philadelphia 76ers,51,23,11.6,3,0.473,0.331,8,0.028,C,27.5,FALSE
+2021,Joel Embiid,Philadelphia 76ers,51,28.5,10.6,2.8,0.513,0.377,2,0.347,C,29.5,FALSE
+2022,Joel Embiid,Philadelphia 76ers,68,30.6,11.7,4.2,0.498,0.371,2,0.307,C,31.6,FALSE
+2023,Joel Embiid,Philadelphia 76ers,66,33.1,10.2,4.2,0.548,0.33,1,0.915,C,33.6,FALSE
+2024,Joel Embiid,Philadelphia 76ers,39,34.7,11,5.6,0.529,0.386,15,0.004,C,51.4,FALSE
+2016,Nikola Jokic,Denver Nuggets,80,10,7,2.4,0.51,0.333,50,0,C,1.3,FALSE
+2017,Nikola Jokic,Denver Nuggets,73,16.7,9.8,4.9,0.578,0.324,15,0.002,C,1.6,FALSE
+2018,Nikola Jokic,Denver Nuggets,75,18.5,10.7,6.1,0.499,0.396,8,0.024,C,24.6,FALSE
+2019,Nikola Jokic,Denver Nuggets,80,20.1,10.8,7.3,0.51,0.307,7,0.048,C,26.1,FALSE
+2020,Nikola Jokic,Denver Nuggets,73,19.9,9.7,7,0.528,0.314,5,0.067,C,27.5,FALSE
+2021,Nikola Jokic,Denver Nuggets,72,26.4,10.8,8.3,0.566,0.388,1,0.971,C,29,FALSE
+2022,Nikola Jokic,Denver Nuggets,74,27.1,13.8,7.9,0.583,0.347,1,0.875,C,32.5,FALSE
+2023,Nikola Jokic,Denver Nuggets,69,24.5,11.8,9.8,0.632,0.382,3,0.137,C,47.6,TRUE
+2024,Nikola Jokic,Denver Nuggets,79,26.4,12.4,9,0.583,0.356,1,0.795,C,51.4,FALSE
+2010,Stephen Curry,Golden State Warriors,80,17.5,4.5,5.9,0.462,0.437,25,0,PG,2.7,FALSE
+2011,Stephen Curry,Golden State Warriors,74,18.6,3.9,5.8,0.48,0.442,20,0,PG,2.9,FALSE
+2012,Stephen Curry,Golden State Warriors,26,14.7,3.4,5.3,0.49,0.455,40,0,PG,3,FALSE
+2013,Stephen Curry,Golden State Warriors,78,22.9,4,6.9,0.453,0.453,6,0.021,PG,9.9,FALSE
+2014,Stephen Curry,Golden State Warriors,78,24,4.3,8.5,0.471,0.424,6,0.025,PG,10.6,FALSE
+2015,Stephen Curry,Golden State Warriors,80,23.8,4.3,7.7,0.487,0.443,1,0.596,PG,11.4,TRUE
+2016,Stephen Curry,Golden State Warriors,79,30.1,5.4,6.7,0.504,0.454,1,1,PG,12.1,FALSE
+2017,Stephen Curry,Golden State Warriors,79,25.3,4.5,6.6,0.468,0.411,5,0.061,PG,34.7,TRUE
+2018,Stephen Curry,Golden State Warriors,51,26.4,5.1,5.2,0.495,0.424,12,0.01,PG,37.5,TRUE
+2019,Stephen Curry,Golden State Warriors,69,27.3,5.3,5.2,0.473,0.437,6,0.065,PG,40.2,FALSE
+2020,Stephen Curry,Golden State Warriors,5,20.8,6.6,6.2,0.402,0.247,50,0,PG,43,FALSE
+2021,Stephen Curry,Golden State Warriors,63,32,5.5,5.8,0.482,0.427,1,0.462,PG,45.8,FALSE
+2022,Stephen Curry,Golden State Warriors,64,25.5,5.2,6.3,0.437,0.38,8,0.014,PG,48.1,TRUE
+2023,Stephen Curry,Golden State Warriors,56,29.5,6.1,6.3,0.493,0.427,5,0.049,PG,51.9,FALSE
+2024,Stephen Curry,Golden State Warriors,74,26.4,4.5,5.1,0.451,0.407,10,0.01,PG,55.8,FALSE
+2014,Giannis Antetokounmpo,Milwaukee Bucks,77,6.8,4.4,1.9,0.414,0.347,50,0,SF,1.9,FALSE
+2015,Giannis Antetokounmpo,Milwaukee Bucks,81,12.7,6.7,2.6,0.491,0.159,45,0,SF,2,FALSE
+2016,Giannis Antetokounmpo,Milwaukee Bucks,80,16.9,7.7,4.3,0.506,0.274,30,0.001,SF,2.9,FALSE
+2017,Giannis Antetokounmpo,Milwaukee Bucks,80,22.9,8.8,5.4,0.521,0.272,8,0.03,PF,22.5,FALSE
+2018,Giannis Antetokounmpo,Milwaukee Bucks,75,26.9,10,4.8,0.529,0.306,5,0.079,PF,24.2,FALSE
+2019,Giannis Antetokounmpo,Milwaukee Bucks,72,27.7,12.5,5.9,0.578,0.256,1,0.941,PF,25.8,FALSE
+2020,Giannis Antetokounmpo,Milwaukee Bucks,63,29.5,13.6,5.6,0.553,0.304,1,0.962,PF,27.5,FALSE
+2021,Giannis Antetokounmpo,Milwaukee Bucks,61,28.1,11,5.9,0.565,0.301,4,0.091,PF,39.3,TRUE
+2022,Giannis Antetokounmpo,Milwaukee Bucks,67,29.9,11.6,5.8,0.553,0.293,3,0.176,PF,42.5,FALSE
+2023,Giannis Antetokounmpo,Milwaukee Bucks,63,31.1,11.8,5.7,0.553,0.274,2,0.223,PF,45.6,FALSE
+2024,Giannis Antetokounmpo,Milwaukee Bucks,73,30.4,11.5,6.5,0.611,0.274,2,0.238,PF,48.8,FALSE

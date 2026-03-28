@@ -1,0 +1,11 @@
+﻿group_number,sample_type,red_count,yellow_count,orange_count,pink_count,total
+8,with_replacement,3,4,4,1,12
+8,with_replacement,3,3,4,2,12
+8,with_replacement,1,2,4,5,12
+8,with_replacement,0,5,3,4,12
+8,with_replacement,3,4,2,3,12
+8,without_replacement,1,4,2,5,12
+8,without_replacement,5,2,4,1,12
+8,without_replacement,4,2,3,3,12
+8,without_replacement,5,2,1,4,12
+8,without_replacement,4,2,5,1,12

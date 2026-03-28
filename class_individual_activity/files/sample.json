@@ -1,0 +1,11 @@
+{
+  "course": "Introduction to Data Science",
+  "instructor": "Dr. Scipioni",
+  "students": 109,
+  "topics": [
+    "statistics",
+    "python",
+    "data visualization"
+  ],
+  "active": true
+}
